@@ -1,0 +1,16 @@
+skill_a,skill_b,support,lift
+JavaScript,Node.js,0.0864,7.3337
+Generative AI,LLMs,0.0573,6.0334
+ETL,Data Modeling,0.0527,5.0808
+NLP,LLMs,0.0348,4.5926
+CI/CD,Linux,0.0406,4.5814
+Kubernetes,CI/CD,0.0496,4.4498
+Spark,ETL,0.0581,4.3386
+Machine Learning,scikit-learn,0.0718,4.11
+PyTorch,LLMs,0.0315,4.109
+REST APIs,Node.js,0.0599,3.9347
+REST APIs,JavaScript,0.0739,3.896
+Deep Learning,PyTorch,0.0424,3.8951
+Deep Learning,scikit-learn,0.0396,3.8761
+Machine Learning,Deep Learning,0.0956,3.798
+Machine Learning,PyTorch,0.0696,3.7379

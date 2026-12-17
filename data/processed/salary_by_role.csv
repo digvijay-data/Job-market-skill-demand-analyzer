@@ -1,0 +1,11 @@
+role,postings,median_lpa,p25_lpa,p75_lpa
+GenAI Engineer,657,20.95,16.95,27.1
+ML Engineer,1015,16.5,13.1,21.19
+Data Scientist,1576,15.6,11.75,20.65
+Data Engineer,1491,13.45,10.5,17.95
+DevOps Engineer,741,12.1,9.5,15.8
+Backend Developer,1346,11.05,8.65,14.46
+Full Stack Developer,1270,8.75,7.15,10.8
+Business Analyst,1257,7.0,5.49,9.1
+BI Developer,775,6.5,5.25,8.1
+Data Analyst,1872,6.2,4.78,8.12

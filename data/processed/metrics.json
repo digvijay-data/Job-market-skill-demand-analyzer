@@ -1,0 +1,49 @@
+{
+  "n_postings": 12000,
+  "date_range": [
+    "2024-01-01",
+    "2025-12-31"
+  ],
+  "salary_disclosed_pct": 72.1,
+  "avg_skills_per_posting": 6.66,
+  "title_normalisation_other_pct": 0.0,
+  "hedonic_r2": 0.912,
+  "premium_recovery_corr": 0.963,
+  "salary_model": {
+    "baseline_role_median": {
+      "MAE_lpa": 3.935,
+      "MAPE_pct": 28.65,
+      "R2": 0.403
+    },
+    "ridge": {
+      "MAE_lpa": 1.789,
+      "MAPE_pct": 13.31,
+      "R2": 0.876
+    },
+    "gbm": {
+      "MAE_lpa": 1.85,
+      "MAPE_pct": 13.64,
+      "R2": 0.871
+    },
+    "selected_model": "ridge",
+    "feature_importance": {
+      "exp_min": 0.2172,
+      "role": 0.2041,
+      "company_type": 0.0807,
+      "city": 0.0119,
+      "sk_LLMs": 0.0109,
+      "sk_Generative AI": 0.0095,
+      "sk_Spark": 0.0025,
+      "sk_Excel": 0.0024,
+      "sk_Kubernetes": 0.0024,
+      "sk_LangChain": 0.0021,
+      "sk_MLOps": 0.002,
+      "sk_AWS": 0.002,
+      "sk_Microservices": 0.0016,
+      "sk_RAG": 0.001,
+      "sk_Vector Databases": 0.001
+    },
+    "n_train": 6381,
+    "n_test": 2276
+  }
+}

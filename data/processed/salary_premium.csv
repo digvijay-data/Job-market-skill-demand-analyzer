@@ -1,0 +1,65 @@
+,category,n_postings,premium_pct,ci_low_pct,ci_high_pct,significant
+LLMs,Generative AI,741,13.813,11.569,16.103,True
+Generative AI,Generative AI,975,10.618,9.02,12.239,True
+LangChain,Generative AI,287,9.071,5.875,12.363,True
+MLOps,ML & AI,458,8.744,6.736,10.789,True
+Golang,Programming,172,8.256,5.533,11.05,True
+Spark,Data Engineering,976,8.054,6.464,9.669,True
+Databricks,Data Engineering,316,7.464,5.217,9.758,True
+Kubernetes,Cloud & DevOps,931,7.438,5.991,8.905,True
+Microservices,Web & Backend,515,6.464,4.341,8.631,True
+Scala,Programming,212,6.03,3.502,8.621,True
+Vector Databases,Generative AI,263,5.687,2.639,8.826,True
+Terraform,Cloud & DevOps,270,5.504,2.656,8.432,True
+dbt,Data Engineering,204,5.496,2.987,8.067,True
+AWS,Cloud & DevOps,2280,5.375,4.448,6.309,True
+Airflow,Data Engineering,479,5.325,3.299,7.392,True
+PyTorch,ML & AI,786,5.241,3.763,6.739,True
+Kafka,Data Engineering,540,5.159,3.519,6.825,True
+GCP,Cloud & DevOps,517,4.858,3.263,6.479,True
+RAG,Generative AI,326,4.36,1.132,7.691,True
+Snowflake,Data Engineering,387,3.683,1.752,5.65,True
+Deep Learning,ML & AI,1066,3.555,2.177,4.951,True
+Stakeholder Management,Professional,928,2.709,1.264,4.175,True
+Flask,Web & Backend,102,2.278,-1.032,5.699,False
+TypeScript,Programming,415,1.756,-0.333,3.888,False
+Node.js,Web & Backend,842,1.414,-0.436,3.297,False
+Computer Vision,ML & AI,436,1.334,-0.526,3.229,False
+PostgreSQL,Web & Backend,540,1.095,-0.529,2.746,False
+Prompt Engineering,Generative AI,270,0.933,-1.982,3.935,False
+NumPy,Analytics & BI,349,0.687,-1.339,2.754,False
+A/B Testing,Analytics & BI,354,0.449,-1.366,2.298,False
+Spring Boot,Web & Backend,295,0.395,-1.792,2.63,False
+R,Programming,355,0.379,-1.415,2.205,False
+Java,Programming,657,0.327,-1.346,2.028,False
+Git,Cloud & DevOps,2320,0.275,-0.61,1.168,False
+JavaScript,Programming,1053,0.192,-2.279,2.725,False
+Azure,Cloud & DevOps,1151,0.16,-1.021,1.355,False
+MongoDB,Web & Backend,697,0.151,-1.342,1.666,False
+SQL,Programming,5168,0.144,-0.702,0.997,False
+scikit-learn,ML & AI,723,0.143,-1.361,1.671,False
+Docker,Cloud & DevOps,1951,0.082,-0.885,1.059,False
+CI/CD,Cloud & DevOps,893,0.021,-1.517,1.584,False
+Tableau,Analytics & BI,1145,-0.069,-1.226,1.101,False
+Looker,Analytics & BI,175,-0.106,-2.57,2.42,False
+Power BI,Analytics & BI,1639,-0.14,-1.384,1.12,False
+Pandas,Analytics & BI,783,-0.143,-1.537,1.272,False
+Communication,Professional,2095,-0.201,-1.276,0.886,False
+Python,Programming,4948,-0.21,-1.077,0.664,False
+REST APIs,Web & Backend,1365,-0.214,-1.568,1.158,False
+Statistics,Analytics & BI,1482,-0.241,-1.413,0.944,False
+React,Web & Backend,725,-0.247,-2.701,2.27,False
+Redis,Web & Backend,324,-0.474,-2.399,1.489,False
+ETL,Data Engineering,980,-0.529,-2.149,1.119,False
+Machine Learning,ML & AI,1781,-0.569,-2.27,1.163,False
+Linux,Cloud & DevOps,764,-0.624,-2.125,0.899,False
+Data Modeling,Data Engineering,779,-0.658,-2.22,0.928,False
+NLP,ML & AI,745,-0.783,-2.174,0.628,False
+Agile,Professional,676,-0.785,-2.24,0.691,False
+FastAPI,Web & Backend,477,-0.842,-2.515,0.859,False
+Django,Web & Backend,255,-1.076,-3.152,1.044,False
+Problem Solving,Professional,848,-1.432,-2.767,-0.078,True
+TensorFlow,ML & AI,578,-1.842,-3.406,-0.252,True
+Hadoop,Data Engineering,323,-2.907,-4.926,-0.846,True
+MySQL,Web & Backend,535,-3.366,-4.908,-1.8,True
+Excel,Analytics & BI,1997,-4.557,-5.877,-3.218,True

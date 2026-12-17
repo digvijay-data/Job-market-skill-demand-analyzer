@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml
+.DS_Store
+# rebuilt by `python -m skill_demand.pipeline`
+data/processed/postings_clean.csv
+data/processed/salary_model.joblib

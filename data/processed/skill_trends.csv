@@ -1,0 +1,65 @@
+,category,overall_share,early_share,late_share,change_pp,growth_pct,slope_pp_per_month,segment
+RAG,Generative AI,0.037,0.007,0.067,6.08,928.35,0.346,Emerging
+Prompt Engineering,Generative AI,0.031,0.006,0.054,4.765,741.207,0.268,Emerging
+Vector Databases,Generative AI,0.03,0.008,0.058,5.096,677.482,0.288,Emerging
+LangChain,Generative AI,0.034,0.009,0.06,5.088,572.969,0.296,Emerging
+Generative AI,Generative AI,0.111,0.038,0.196,15.868,420.703,0.882,Hot
+LLMs,Generative AI,0.085,0.035,0.143,10.815,312.147,0.61,Hot
+FastAPI,Web & Backend,0.054,0.027,0.073,4.636,172.612,0.269,Emerging
+MLOps,ML & AI,0.052,0.03,0.066,3.595,118.699,0.206,Emerging
+dbt,Data Engineering,0.024,0.016,0.031,1.525,96.737,0.077,Emerging
+PyTorch,ML & AI,0.09,0.068,0.117,4.906,72.072,0.29,Hot
+TypeScript,Programming,0.047,0.036,0.056,1.989,55.5,0.125,Emerging
+Golang,Programming,0.02,0.015,0.022,0.736,50.309,0.042,Emerging
+NLP,ML & AI,0.089,0.073,0.105,3.22,44.268,0.189,Hot
+Databricks,Data Engineering,0.037,0.032,0.044,1.205,38.037,0.073,Emerging
+Kubernetes,Cloud & DevOps,0.109,0.095,0.129,3.382,35.58,0.178,Hot
+Snowflake,Data Engineering,0.042,0.035,0.047,1.194,34.214,0.079,Emerging
+Looker,Analytics & BI,0.02,0.018,0.023,0.543,30.939,0.032,Emerging
+Azure,Cloud & DevOps,0.134,0.12,0.15,3.036,25.339,0.182,Hot
+Deep Learning,ML & AI,0.121,0.111,0.132,2.111,18.952,0.128,Hot
+Terraform,Cloud & DevOps,0.031,0.026,0.03,0.456,17.862,0.037,Emerging
+GCP,Cloud & DevOps,0.06,0.054,0.063,0.894,16.435,0.036,Emerging
+REST APIs,Web & Backend,0.157,0.142,0.165,2.304,16.222,0.119,Hot
+Linux,Cloud & DevOps,0.087,0.08,0.092,1.133,14.12,0.056,Established
+MongoDB,Web & Backend,0.079,0.078,0.089,1.045,13.33,0.042,Niche
+React,Web & Backend,0.082,0.079,0.088,0.914,11.571,0.061,Established
+Machine Learning,ML & AI,0.207,0.2,0.221,2.102,10.493,0.103,Established
+JavaScript,Programming,0.121,0.116,0.128,1.205,10.379,0.064,Established
+Git,Cloud & DevOps,0.269,0.253,0.276,2.354,9.31,0.129,Established
+Node.js,Web & Backend,0.097,0.095,0.104,0.865,9.099,0.035,Established
+Computer Vision,ML & AI,0.05,0.047,0.051,0.418,8.944,0.019,Niche
+Docker,Cloud & DevOps,0.23,0.22,0.239,1.837,8.345,0.107,Established
+Python,Programming,0.573,0.554,0.597,4.311,7.78,0.223,Established
+Django,Web & Backend,0.029,0.031,0.032,0.164,5.317,-0.003,Niche
+PostgreSQL,Web & Backend,0.061,0.061,0.065,0.323,5.265,0.004,Niche
+AWS,Cloud & DevOps,0.264,0.264,0.274,1.025,3.884,0.062,Established
+Redis,Web & Backend,0.038,0.037,0.037,-0.038,-1.02,-0.018,Niche
+Microservices,Web & Backend,0.059,0.063,0.063,-0.069,-1.091,-0.014,Niche
+CI/CD,Cloud & DevOps,0.102,0.102,0.1,-0.189,-1.851,-0.018,Established
+Agile,Professional,0.08,0.077,0.076,-0.149,-1.928,-0.019,Established
+Stakeholder Management,Professional,0.105,0.106,0.101,-0.467,-4.427,-0.036,Established
+scikit-learn,ML & AI,0.084,0.087,0.083,-0.389,-4.459,-0.008,Established
+Data Modeling,Data Engineering,0.09,0.097,0.09,-0.645,-6.665,-0.055,Established
+NumPy,Analytics & BI,0.042,0.041,0.038,-0.305,-7.464,-0.027,Niche
+Problem Solving,Professional,0.095,0.097,0.089,-0.782,-8.102,-0.048,Established
+Airflow,Data Engineering,0.056,0.06,0.055,-0.53,-8.778,-0.02,Niche
+SQL,Programming,0.603,0.636,0.575,-6.097,-9.587,-0.323,Established
+Power BI,Analytics & BI,0.188,0.195,0.175,-1.987,-10.215,-0.124,Declining
+MySQL,Web & Backend,0.062,0.064,0.057,-0.706,-10.996,-0.058,Declining
+ETL,Data Engineering,0.115,0.119,0.104,-1.507,-12.699,-0.06,Declining
+Spark,Data Engineering,0.117,0.128,0.111,-1.66,-12.978,-0.082,Declining
+Spring Boot,Web & Backend,0.034,0.036,0.03,-0.52,-14.624,-0.021,Declining
+Java,Programming,0.076,0.083,0.07,-1.23,-14.863,-0.069,Declining
+Statistics,Analytics & BI,0.17,0.19,0.159,-3.095,-16.268,-0.174,Declining
+Communication,Professional,0.24,0.256,0.214,-4.275,-16.681,-0.225,Declining
+Pandas,Analytics & BI,0.091,0.101,0.083,-1.8,-17.763,-0.089,Declining
+Kafka,Data Engineering,0.062,0.067,0.055,-1.196,-17.919,-0.061,Declining
+Excel,Analytics & BI,0.23,0.253,0.207,-4.629,-18.284,-0.294,Declining
+TensorFlow,ML & AI,0.067,0.079,0.062,-1.725,-21.756,-0.098,Declining
+Scala,Programming,0.025,0.029,0.02,-0.877,-30.346,-0.051,Declining
+Tableau,Analytics & BI,0.13,0.157,0.107,-4.964,-31.632,-0.284,Declining
+A/B Testing,Analytics & BI,0.04,0.049,0.033,-1.631,-32.978,-0.087,Declining
+R,Programming,0.04,0.048,0.032,-1.599,-33.338,-0.099,Declining
+Flask,Web & Backend,0.011,0.015,0.009,-0.617,-40.783,-0.036,Declining
+Hadoop,Data Engineering,0.039,0.061,0.022,-3.915,-64.496,-0.206,Declining
