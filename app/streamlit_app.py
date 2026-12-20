@@ -240,6 +240,7 @@ with tab5:
     q = st.text_input("Search descriptions (e.g. 'LangChain', 'Snowflake', 'immediate joiner')")
     view = d if not q else d[d["description"].str.contains(q, case=False, regex=False)]
     st.caption(f"{len(view):,} postings")
+    view = view.assign(posted_date=view["posted_date"].dt.date)
     st.dataframe(view[["posted_date", "job_title", "role", "city", "company_type", "exp_min", "exp_max",
                        "salary_min_lpa", "salary_max_lpa", "skills", "description"]].head(500),
                  hide_index=True, use_container_width=True, height=520)

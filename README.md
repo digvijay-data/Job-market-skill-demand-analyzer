@@ -61,17 +61,30 @@ The linear model wins narrowly because log-salary is close to additive in these 
 
 ---
 
-## Dashboard
+## Dashboard screenshots
 
-```bash
-streamlit run app/streamlit_app.py
-```
+All screenshots below are of the real Streamlit app running locally (`streamlit run app/streamlit_app.py`).
 
-| Trends | Skill-gap advisor |
-|---|---|
-| ![Trends](reports/screenshots/dashboard_trends.png) | ![Advisor](reports/screenshots/dashboard_advisor.png) |
+**1. Skill demand:** KPIs, top skills, skill categories and the skill pairs employers ask for together.
+![Skill demand tab](reports/screenshots/dashboard_demand.png)
 
+**2. Skill fingerprint by role:** what share of each role's postings ask for each skill.
+![Role heatmap](reports/screenshots/dashboard_role_heatmap.png)
+
+**3. Trends:** compare any skills month by month and see the fastest risers and fallers.
+![Trends tab](reports/screenshots/dashboard_trends.png)
+
+**4. Salary:** pay by role and city, and the salary premium per skill with 95% confidence intervals.
 ![Salary tab](reports/screenshots/dashboard_salary.png)
+
+**5. Skill-gap advisor:** pick your skills and a target role to get your fit score for every role and a ranked list of skills to learn next.
+![Skill-gap advisor](reports/screenshots/dashboard_advisor.png)
+
+**6. Advisor with a pasted resume:** skills are detected from free text, and the app estimates salary today and after learning the top 3 recommended skills.
+![Advisor with resume text](reports/screenshots/dashboard_advisor_resume.png)
+
+**7. Explore postings:** full-text search over postings, with filters and CSV download.
+![Explore postings](reports/screenshots/dashboard_explore.png)
 
 ---
 
