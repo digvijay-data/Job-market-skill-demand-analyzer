@@ -6,7 +6,30 @@ An end-to-end data analysis and ML project: it turns free-text job postings into
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-red) ![Tests](https://img.shields.io/badge/tests-20%20passing-brightgreen) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-![Dashboard: skill demand](reports/screenshots/dashboard_demand.png)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://job-market-skill-demand-analyzer.streamlit.app) **Live demo:** https://job-market-skill-demand-analyzer.streamlit.app *(deploy steps below)*
+
+![Demo: clicking through the dashboard](reports/screenshots/demo.gif)
+
+---
+
+## The business problem
+
+Hiring and upskilling decisions in Indian tech are mostly made on gut feel and LinkedIn anecdotes:
+
+* **Job seekers and students** don't know which skills to learn next, or whether a course will actually pay off.
+* **Training companies and colleges** design syllabi that lag the market by a year or more.
+* **Recruiters and HR teams** struggle to benchmark salaries and write realistic job descriptions.
+
+The raw signal exists (thousands of job postings every month), but it is unstructured free text with messy titles and hidden salaries.
+
+## How this project solves it
+
+1. **Structures the text.** NLP extracts 65 canonical skills from free-text descriptions and maps 48 messy job titles to 10 role families.
+2. **Measures demand and momentum.** It shows which skills are asked for, by which roles and cities, and which are rising or falling month by month.
+3. **Prices each skill.** A hedonic regression separates the pay effect of a skill from role, city, company type and seniority.
+4. **Turns it into advice.** A salary model plus a skill-gap advisor tells a person how well they fit each role, what to learn next, and the expected salary impact.
+
+**Final output:** an interactive dashboard, an analysis notebook, ready-to-use CSV tables (`data/processed/`) and charts (`reports/figures/`).
 
 ---
 
@@ -35,6 +58,28 @@ An end-to-end data analysis and ML project: it turns free-text job postings into
 ![Skill fingerprint by role](reports/figures/role_skill_heatmap.png)
 
 ---
+
+## Architecture and workflow
+
+```mermaid
+flowchart LR
+    A[Raw job postings CSV<br/>title, city, salary band,<br/>free-text description] --> B[preprocess.py<br/>title normalisation<br/>salary midpoint, seniority]
+    B --> C[skills.py<br/>regex NLP skill extraction<br/>65 skills, 150+ aliases]
+    C --> D[(Skill matrix<br/>postings x skills)]
+    D --> E[analysis.py<br/>demand, trends,<br/>co-occurrence lift]
+    D --> F[analysis.py<br/>hedonic salary<br/>premium regression]
+    D --> G[model.py<br/>salary prediction<br/>Ridge vs GBM, out-of-time test]
+    E --> H[recommender.py<br/>role fit + skill-gap advice]
+    F --> H
+    G --> H
+    E --> I[data/processed/*.csv<br/>reports/figures/*.png<br/>metrics.json]
+    F --> I
+    G --> I
+    H --> J[Streamlit dashboard<br/>app/streamlit_app.py]
+    I --> J
+```
+
+`python -m skill_demand.pipeline` runs every step from raw CSV to tables, figures, metrics and the saved model; the dashboard reads those outputs (and builds them on first launch if they are missing).
 
 ## What's inside
 
@@ -103,6 +148,18 @@ pytest                                   # run the test suite
 
 `pip install -r requirements.txt` installs the package in editable mode, so `python -m skill_demand.pipeline` works from the repo root. Use `make all` as a shortcut on macOS or Linux.
 
+### Run the tests
+
+```bash
+pytest -q          # 20 tests: skill extraction, title rules, data checks, analysis, model, recommender, dashboard
+```
+
+The tests check, for example, that "R&D" is not read as the R language, that the regression recovers the known salary premiums, that the salary model beats the baseline, and that every dashboard tab renders without errors. GitHub Actions runs the pipeline and the tests on every push.
+
+### Sample dataset
+
+`data/sample/job_postings_sample.csv` holds 200 postings for a quick look without opening the full 12,000-row file in `data/raw/`.
+
 ### Use it on real data
 
 The pipeline only needs these columns, which any job-board scrape or export can provide:
@@ -110,6 +167,18 @@ The pipeline only needs these columns, which any job-board scrape or export can 
 `job_id, posted_date, job_title, company_type, city, work_mode, exp_min, exp_max, salary_min_lpa, salary_max_lpa, description`
 
 Drop your CSV at `data/raw/job_postings.csv` (or pass `--raw path.csv`) and run the pipeline. Add new skills or aliases in `src/skill_demand/skills.py` and new title rules in `src/skill_demand/preprocess.py`.
+
+---
+
+## Deploy the live demo (Streamlit Community Cloud, free)
+
+1. Push this repo to GitHub (public).
+2. Go to [share.streamlit.io](https://share.streamlit.io), sign in with GitHub and click **Create app**.
+3. Pick the repo, branch `main`, main file `app/streamlit_app.py`.
+4. Under **Advanced settings**, choose Python 3.12 and set the app URL to `job-market-skill-demand-analyzer`.
+5. Click **Deploy**. The first launch builds the processed data and model in about 30 seconds; after that it loads instantly.
+
+The badge and link at the top of this README point to that URL.
 
 ---
 
@@ -133,11 +202,12 @@ job-market-skill-demand-analyzer/
 ├── app/streamlit_app.py           # interactive dashboard
 ├── data/
 │   ├── raw/job_postings.csv       # 12,000 postings (synthetic, reproducible)
+│   ├── sample/                    # 200-row sample for a quick look
 │   └── processed/                 # analysis tables + metrics.json (model and clean data are rebuilt)
 ├── notebooks/01_skill_demand_analysis.ipynb   # full EDA and modelling walkthrough
 ├── reports/
 │   ├── figures/                   # static charts used above
-│   └── screenshots/               # dashboard screenshots
+│   └── screenshots/               # dashboard screenshots + demo.gif
 ├── src/skill_demand/
 │   ├── skills.py                  # taxonomy + skill extraction
 │   ├── preprocess.py              # title normalisation, cleaning, skill matrix
