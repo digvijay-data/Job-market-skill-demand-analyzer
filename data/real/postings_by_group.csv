@@ -1,0 +1,654 @@
+quarter,role,city,postings,with_skills
+2023Q1,Business Analyst,Ahmedabad,1,1
+2023Q1,Business Analyst,Bengaluru,18,15
+2023Q1,Business Analyst,Chennai,3,3
+2023Q1,Business Analyst,Delhi NCR,9,7
+2023Q1,Business Analyst,Hyderabad,156,137
+2023Q1,Business Analyst,Mumbai,1,1
+2023Q1,Business Analyst,Other or not stated,133,102
+2023Q1,Business Analyst,Pune,2,2
+2023Q1,Business Analyst,Remote,91,52
+2023Q1,Cloud Engineer,Bengaluru,26,24
+2023Q1,Cloud Engineer,Chennai,3,3
+2023Q1,Cloud Engineer,Delhi NCR,4,4
+2023Q1,Cloud Engineer,Hyderabad,18,17
+2023Q1,Cloud Engineer,Mumbai,5,3
+2023Q1,Cloud Engineer,Other or not stated,17,13
+2023Q1,Cloud Engineer,Pune,5,5
+2023Q1,Cloud Engineer,Remote,21,13
+2023Q1,Data Analyst,Ahmedabad,3,2
+2023Q1,Data Analyst,Bengaluru,106,94
+2023Q1,Data Analyst,Chennai,35,29
+2023Q1,Data Analyst,Delhi NCR,54,48
+2023Q1,Data Analyst,Hyderabad,584,497
+2023Q1,Data Analyst,Kolkata,4,2
+2023Q1,Data Analyst,Mumbai,29,26
+2023Q1,Data Analyst,Other or not stated,489,392
+2023Q1,Data Analyst,Pune,37,34
+2023Q1,Data Analyst,Remote,287,229
+2023Q1,Data Engineer,Ahmedabad,34,33
+2023Q1,Data Engineer,Bengaluru,1634,1563
+2023Q1,Data Engineer,Chennai,426,407
+2023Q1,Data Engineer,Delhi NCR,523,502
+2023Q1,Data Engineer,Hyderabad,730,701
+2023Q1,Data Engineer,Kolkata,28,27
+2023Q1,Data Engineer,Mumbai,303,292
+2023Q1,Data Engineer,Other or not stated,815,774
+2023Q1,Data Engineer,Pune,574,552
+2023Q1,Data Engineer,Remote,683,652
+2023Q1,Data Scientist,Ahmedabad,21,19
+2023Q1,Data Scientist,Bengaluru,1008,915
+2023Q1,Data Scientist,Chennai,251,222
+2023Q1,Data Scientist,Delhi NCR,467,432
+2023Q1,Data Scientist,Hyderabad,409,351
+2023Q1,Data Scientist,Kolkata,16,12
+2023Q1,Data Scientist,Mumbai,271,227
+2023Q1,Data Scientist,Other or not stated,502,424
+2023Q1,Data Scientist,Pune,264,223
+2023Q1,Data Scientist,Remote,385,300
+2023Q1,Machine Learning Engineer,Ahmedabad,1,1
+2023Q1,Machine Learning Engineer,Bengaluru,55,52
+2023Q1,Machine Learning Engineer,Chennai,11,10
+2023Q1,Machine Learning Engineer,Delhi NCR,13,13
+2023Q1,Machine Learning Engineer,Hyderabad,13,12
+2023Q1,Machine Learning Engineer,Kolkata,1,1
+2023Q1,Machine Learning Engineer,Mumbai,6,5
+2023Q1,Machine Learning Engineer,Other or not stated,16,16
+2023Q1,Machine Learning Engineer,Pune,13,12
+2023Q1,Machine Learning Engineer,Remote,12,12
+2023Q1,Software Engineer,Bengaluru,123,115
+2023Q1,Software Engineer,Chennai,25,24
+2023Q1,Software Engineer,Delhi NCR,37,37
+2023Q1,Software Engineer,Hyderabad,105,99
+2023Q1,Software Engineer,Kolkata,2,2
+2023Q1,Software Engineer,Mumbai,23,22
+2023Q1,Software Engineer,Other or not stated,86,83
+2023Q1,Software Engineer,Pune,49,47
+2023Q1,Software Engineer,Remote,71,66
+2023Q2,Business Analyst,Bengaluru,13,8
+2023Q2,Business Analyst,Chennai,2,2
+2023Q2,Business Analyst,Delhi NCR,6,4
+2023Q2,Business Analyst,Hyderabad,58,45
+2023Q2,Business Analyst,Mumbai,2,2
+2023Q2,Business Analyst,Other or not stated,236,187
+2023Q2,Business Analyst,Pune,3,2
+2023Q2,Business Analyst,Remote,79,64
+2023Q2,Cloud Engineer,Ahmedabad,1,1
+2023Q2,Cloud Engineer,Bengaluru,9,8
+2023Q2,Cloud Engineer,Chennai,6,2
+2023Q2,Cloud Engineer,Delhi NCR,1,1
+2023Q2,Cloud Engineer,Hyderabad,14,14
+2023Q2,Cloud Engineer,Mumbai,6,4
+2023Q2,Cloud Engineer,Other or not stated,12,9
+2023Q2,Cloud Engineer,Pune,7,5
+2023Q2,Cloud Engineer,Remote,11,11
+2023Q2,Data Analyst,Ahmedabad,3,2
+2023Q2,Data Analyst,Bengaluru,68,60
+2023Q2,Data Analyst,Chennai,21,16
+2023Q2,Data Analyst,Delhi NCR,44,39
+2023Q2,Data Analyst,Hyderabad,176,153
+2023Q2,Data Analyst,Kolkata,3,2
+2023Q2,Data Analyst,Mumbai,28,24
+2023Q2,Data Analyst,Other or not stated,621,485
+2023Q2,Data Analyst,Pune,18,16
+2023Q2,Data Analyst,Remote,221,189
+2023Q2,Data Engineer,Ahmedabad,38,37
+2023Q2,Data Engineer,Bengaluru,1491,1428
+2023Q2,Data Engineer,Chennai,438,419
+2023Q2,Data Engineer,Delhi NCR,463,438
+2023Q2,Data Engineer,Hyderabad,655,630
+2023Q2,Data Engineer,Kolkata,27,24
+2023Q2,Data Engineer,Mumbai,282,268
+2023Q2,Data Engineer,Other or not stated,835,750
+2023Q2,Data Engineer,Pune,462,446
+2023Q2,Data Engineer,Remote,536,528
+2023Q2,Data Scientist,Ahmedabad,31,28
+2023Q2,Data Scientist,Bengaluru,907,815
+2023Q2,Data Scientist,Chennai,209,185
+2023Q2,Data Scientist,Delhi NCR,383,335
+2023Q2,Data Scientist,Hyderabad,302,260
+2023Q2,Data Scientist,Kolkata,20,18
+2023Q2,Data Scientist,Mumbai,291,260
+2023Q2,Data Scientist,Other or not stated,561,447
+2023Q2,Data Scientist,Pune,244,218
+2023Q2,Data Scientist,Remote,241,215
+2023Q2,Machine Learning Engineer,Bengaluru,43,41
+2023Q2,Machine Learning Engineer,Chennai,6,6
+2023Q2,Machine Learning Engineer,Delhi NCR,5,5
+2023Q2,Machine Learning Engineer,Hyderabad,20,19
+2023Q2,Machine Learning Engineer,Mumbai,4,3
+2023Q2,Machine Learning Engineer,Other or not stated,20,18
+2023Q2,Machine Learning Engineer,Pune,14,14
+2023Q2,Machine Learning Engineer,Remote,12,11
+2023Q2,Software Engineer,Ahmedabad,3,3
+2023Q2,Software Engineer,Bengaluru,101,94
+2023Q2,Software Engineer,Chennai,13,12
+2023Q2,Software Engineer,Delhi NCR,23,22
+2023Q2,Software Engineer,Hyderabad,67,66
+2023Q2,Software Engineer,Mumbai,18,16
+2023Q2,Software Engineer,Other or not stated,69,60
+2023Q2,Software Engineer,Pune,23,21
+2023Q2,Software Engineer,Remote,66,59
+2023Q3,Business Analyst,Ahmedabad,1,1
+2023Q3,Business Analyst,Bengaluru,16,13
+2023Q3,Business Analyst,Chennai,9,5
+2023Q3,Business Analyst,Delhi NCR,9,7
+2023Q3,Business Analyst,Hyderabad,124,107
+2023Q3,Business Analyst,Kolkata,1,1
+2023Q3,Business Analyst,Mumbai,1,1
+2023Q3,Business Analyst,Other or not stated,233,169
+2023Q3,Business Analyst,Pune,8,7
+2023Q3,Business Analyst,Remote,75,57
+2023Q3,Cloud Engineer,Bengaluru,20,19
+2023Q3,Cloud Engineer,Chennai,4,4
+2023Q3,Cloud Engineer,Delhi NCR,5,5
+2023Q3,Cloud Engineer,Hyderabad,10,9
+2023Q3,Cloud Engineer,Mumbai,2,2
+2023Q3,Cloud Engineer,Other or not stated,21,14
+2023Q3,Cloud Engineer,Pune,11,11
+2023Q3,Cloud Engineer,Remote,11,7
+2023Q3,Data Analyst,Bengaluru,128,115
+2023Q3,Data Analyst,Chennai,42,35
+2023Q3,Data Analyst,Delhi NCR,69,59
+2023Q3,Data Analyst,Hyderabad,364,301
+2023Q3,Data Analyst,Kolkata,2,0
+2023Q3,Data Analyst,Mumbai,43,37
+2023Q3,Data Analyst,Other or not stated,916,719
+2023Q3,Data Analyst,Pune,39,32
+2023Q3,Data Analyst,Remote,253,214
+2023Q3,Data Engineer,Ahmedabad,33,32
+2023Q3,Data Engineer,Bengaluru,1270,1211
+2023Q3,Data Engineer,Chennai,368,347
+2023Q3,Data Engineer,Delhi NCR,535,495
+2023Q3,Data Engineer,Hyderabad,632,601
+2023Q3,Data Engineer,Kolkata,35,31
+2023Q3,Data Engineer,Mumbai,245,230
+2023Q3,Data Engineer,Other or not stated,1062,911
+2023Q3,Data Engineer,Pune,428,412
+2023Q3,Data Engineer,Remote,498,481
+2023Q3,Data Scientist,Ahmedabad,21,17
+2023Q3,Data Scientist,Bengaluru,985,885
+2023Q3,Data Scientist,Chennai,245,204
+2023Q3,Data Scientist,Delhi NCR,404,356
+2023Q3,Data Scientist,Hyderabad,337,285
+2023Q3,Data Scientist,Kolkata,22,17
+2023Q3,Data Scientist,Mumbai,260,223
+2023Q3,Data Scientist,Other or not stated,837,688
+2023Q3,Data Scientist,Pune,242,206
+2023Q3,Data Scientist,Remote,275,243
+2023Q3,Machine Learning Engineer,Ahmedabad,1,1
+2023Q3,Machine Learning Engineer,Bengaluru,41,41
+2023Q3,Machine Learning Engineer,Chennai,8,8
+2023Q3,Machine Learning Engineer,Delhi NCR,21,20
+2023Q3,Machine Learning Engineer,Hyderabad,22,19
+2023Q3,Machine Learning Engineer,Mumbai,11,11
+2023Q3,Machine Learning Engineer,Other or not stated,31,24
+2023Q3,Machine Learning Engineer,Pune,9,9
+2023Q3,Machine Learning Engineer,Remote,21,20
+2023Q3,Software Engineer,Ahmedabad,3,3
+2023Q3,Software Engineer,Bengaluru,102,99
+2023Q3,Software Engineer,Chennai,17,16
+2023Q3,Software Engineer,Delhi NCR,24,24
+2023Q3,Software Engineer,Hyderabad,57,56
+2023Q3,Software Engineer,Mumbai,24,20
+2023Q3,Software Engineer,Other or not stated,83,72
+2023Q3,Software Engineer,Pune,49,48
+2023Q3,Software Engineer,Remote,60,58
+2023Q4,Business Analyst,Ahmedabad,1,1
+2023Q4,Business Analyst,Bengaluru,19,12
+2023Q4,Business Analyst,Chennai,13,8
+2023Q4,Business Analyst,Delhi NCR,6,3
+2023Q4,Business Analyst,Hyderabad,165,120
+2023Q4,Business Analyst,Kolkata,1,1
+2023Q4,Business Analyst,Mumbai,4,3
+2023Q4,Business Analyst,Other or not stated,210,156
+2023Q4,Business Analyst,Pune,5,3
+2023Q4,Business Analyst,Remote,109,85
+2023Q4,Cloud Engineer,Bengaluru,19,18
+2023Q4,Cloud Engineer,Chennai,5,5
+2023Q4,Cloud Engineer,Delhi NCR,8,7
+2023Q4,Cloud Engineer,Hyderabad,12,9
+2023Q4,Cloud Engineer,Mumbai,2,2
+2023Q4,Cloud Engineer,Other or not stated,23,17
+2023Q4,Cloud Engineer,Pune,10,9
+2023Q4,Cloud Engineer,Remote,15,15
+2023Q4,Data Analyst,Ahmedabad,3,1
+2023Q4,Data Analyst,Bengaluru,106,97
+2023Q4,Data Analyst,Chennai,21,17
+2023Q4,Data Analyst,Delhi NCR,56,50
+2023Q4,Data Analyst,Hyderabad,354,292
+2023Q4,Data Analyst,Kolkata,1,0
+2023Q4,Data Analyst,Mumbai,51,38
+2023Q4,Data Analyst,Other or not stated,1052,800
+2023Q4,Data Analyst,Pune,38,34
+2023Q4,Data Analyst,Remote,386,328
+2023Q4,Data Engineer,Ahmedabad,29,26
+2023Q4,Data Engineer,Bengaluru,1102,1066
+2023Q4,Data Engineer,Chennai,293,279
+2023Q4,Data Engineer,Delhi NCR,525,506
+2023Q4,Data Engineer,Hyderabad,602,584
+2023Q4,Data Engineer,Kolkata,18,18
+2023Q4,Data Engineer,Mumbai,314,301
+2023Q4,Data Engineer,Other or not stated,1611,1433
+2023Q4,Data Engineer,Pune,390,376
+2023Q4,Data Engineer,Remote,646,633
+2023Q4,Data Scientist,Ahmedabad,32,22
+2023Q4,Data Scientist,Bengaluru,838,768
+2023Q4,Data Scientist,Chennai,189,166
+2023Q4,Data Scientist,Delhi NCR,548,492
+2023Q4,Data Scientist,Hyderabad,386,342
+2023Q4,Data Scientist,Kolkata,20,16
+2023Q4,Data Scientist,Mumbai,288,255
+2023Q4,Data Scientist,Other or not stated,1319,1088
+2023Q4,Data Scientist,Pune,270,232
+2023Q4,Data Scientist,Remote,329,291
+2023Q4,Machine Learning Engineer,Ahmedabad,2,2
+2023Q4,Machine Learning Engineer,Bengaluru,39,39
+2023Q4,Machine Learning Engineer,Chennai,11,10
+2023Q4,Machine Learning Engineer,Delhi NCR,24,24
+2023Q4,Machine Learning Engineer,Hyderabad,29,26
+2023Q4,Machine Learning Engineer,Kolkata,1,1
+2023Q4,Machine Learning Engineer,Mumbai,13,10
+2023Q4,Machine Learning Engineer,Other or not stated,59,55
+2023Q4,Machine Learning Engineer,Pune,15,15
+2023Q4,Machine Learning Engineer,Remote,36,32
+2023Q4,Software Engineer,Ahmedabad,1,1
+2023Q4,Software Engineer,Bengaluru,81,70
+2023Q4,Software Engineer,Chennai,17,15
+2023Q4,Software Engineer,Delhi NCR,23,18
+2023Q4,Software Engineer,Hyderabad,105,92
+2023Q4,Software Engineer,Mumbai,15,14
+2023Q4,Software Engineer,Other or not stated,98,85
+2023Q4,Software Engineer,Pune,22,19
+2023Q4,Software Engineer,Remote,68,63
+2024Q1,Business Analyst,Bengaluru,24,21
+2024Q1,Business Analyst,Chennai,5,4
+2024Q1,Business Analyst,Delhi NCR,8,6
+2024Q1,Business Analyst,Hyderabad,145,111
+2024Q1,Business Analyst,Mumbai,4,4
+2024Q1,Business Analyst,Other or not stated,236,181
+2024Q1,Business Analyst,Pune,3,1
+2024Q1,Business Analyst,Remote,122,84
+2024Q1,Cloud Engineer,Bengaluru,19,17
+2024Q1,Cloud Engineer,Chennai,9,6
+2024Q1,Cloud Engineer,Delhi NCR,7,6
+2024Q1,Cloud Engineer,Hyderabad,11,11
+2024Q1,Cloud Engineer,Mumbai,7,7
+2024Q1,Cloud Engineer,Other or not stated,23,20
+2024Q1,Cloud Engineer,Pune,10,10
+2024Q1,Cloud Engineer,Remote,18,18
+2024Q1,Data Analyst,Ahmedabad,5,4
+2024Q1,Data Analyst,Bengaluru,89,78
+2024Q1,Data Analyst,Chennai,23,18
+2024Q1,Data Analyst,Delhi NCR,56,45
+2024Q1,Data Analyst,Hyderabad,333,288
+2024Q1,Data Analyst,Kolkata,1,1
+2024Q1,Data Analyst,Mumbai,27,23
+2024Q1,Data Analyst,Other or not stated,980,804
+2024Q1,Data Analyst,Pune,24,23
+2024Q1,Data Analyst,Remote,375,316
+2024Q1,Data Engineer,Ahmedabad,28,28
+2024Q1,Data Engineer,Bengaluru,1096,1064
+2024Q1,Data Engineer,Chennai,306,299
+2024Q1,Data Engineer,Delhi NCR,420,400
+2024Q1,Data Engineer,Hyderabad,627,606
+2024Q1,Data Engineer,Kolkata,17,15
+2024Q1,Data Engineer,Mumbai,278,263
+2024Q1,Data Engineer,Other or not stated,1960,1828
+2024Q1,Data Engineer,Pune,409,400
+2024Q1,Data Engineer,Remote,714,693
+2024Q1,Data Scientist,Ahmedabad,15,14
+2024Q1,Data Scientist,Bengaluru,645,581
+2024Q1,Data Scientist,Chennai,152,141
+2024Q1,Data Scientist,Delhi NCR,328,291
+2024Q1,Data Scientist,Hyderabad,339,301
+2024Q1,Data Scientist,Kolkata,12,10
+2024Q1,Data Scientist,Mumbai,212,195
+2024Q1,Data Scientist,Other or not stated,1223,1065
+2024Q1,Data Scientist,Pune,184,167
+2024Q1,Data Scientist,Remote,434,389
+2024Q1,Machine Learning Engineer,Ahmedabad,3,3
+2024Q1,Machine Learning Engineer,Bengaluru,49,44
+2024Q1,Machine Learning Engineer,Chennai,12,9
+2024Q1,Machine Learning Engineer,Delhi NCR,23,22
+2024Q1,Machine Learning Engineer,Hyderabad,21,18
+2024Q1,Machine Learning Engineer,Mumbai,6,6
+2024Q1,Machine Learning Engineer,Other or not stated,73,67
+2024Q1,Machine Learning Engineer,Pune,23,20
+2024Q1,Machine Learning Engineer,Remote,29,27
+2024Q1,Software Engineer,Bengaluru,96,91
+2024Q1,Software Engineer,Chennai,14,14
+2024Q1,Software Engineer,Delhi NCR,12,11
+2024Q1,Software Engineer,Hyderabad,77,67
+2024Q1,Software Engineer,Kolkata,1,1
+2024Q1,Software Engineer,Mumbai,9,9
+2024Q1,Software Engineer,Other or not stated,91,83
+2024Q1,Software Engineer,Pune,25,24
+2024Q1,Software Engineer,Remote,64,55
+2024Q2,Business Analyst,Bengaluru,13,11
+2024Q2,Business Analyst,Chennai,1,1
+2024Q2,Business Analyst,Delhi NCR,10,9
+2024Q2,Business Analyst,Hyderabad,84,61
+2024Q2,Business Analyst,Mumbai,4,3
+2024Q2,Business Analyst,Other or not stated,196,144
+2024Q2,Business Analyst,Pune,1,1
+2024Q2,Business Analyst,Remote,72,52
+2024Q2,Cloud Engineer,Bengaluru,18,14
+2024Q2,Cloud Engineer,Chennai,4,4
+2024Q2,Cloud Engineer,Delhi NCR,4,3
+2024Q2,Cloud Engineer,Hyderabad,13,11
+2024Q2,Cloud Engineer,Mumbai,3,2
+2024Q2,Cloud Engineer,Other or not stated,17,12
+2024Q2,Cloud Engineer,Pune,4,4
+2024Q2,Cloud Engineer,Remote,9,8
+2024Q2,Data Analyst,Ahmedabad,6,4
+2024Q2,Data Analyst,Bengaluru,77,74
+2024Q2,Data Analyst,Chennai,10,8
+2024Q2,Data Analyst,Delhi NCR,48,45
+2024Q2,Data Analyst,Hyderabad,254,217
+2024Q2,Data Analyst,Kolkata,1,1
+2024Q2,Data Analyst,Mumbai,17,15
+2024Q2,Data Analyst,Other or not stated,676,564
+2024Q2,Data Analyst,Pune,25,20
+2024Q2,Data Analyst,Remote,286,237
+2024Q2,Data Engineer,Ahmedabad,43,39
+2024Q2,Data Engineer,Bengaluru,840,796
+2024Q2,Data Engineer,Chennai,230,221
+2024Q2,Data Engineer,Delhi NCR,335,323
+2024Q2,Data Engineer,Hyderabad,460,443
+2024Q2,Data Engineer,Kolkata,12,11
+2024Q2,Data Engineer,Mumbai,265,260
+2024Q2,Data Engineer,Other or not stated,1634,1562
+2024Q2,Data Engineer,Pune,362,352
+2024Q2,Data Engineer,Remote,529,516
+2024Q2,Data Scientist,Ahmedabad,13,13
+2024Q2,Data Scientist,Bengaluru,474,437
+2024Q2,Data Scientist,Chennai,119,110
+2024Q2,Data Scientist,Delhi NCR,243,214
+2024Q2,Data Scientist,Hyderabad,303,266
+2024Q2,Data Scientist,Kolkata,13,11
+2024Q2,Data Scientist,Mumbai,146,135
+2024Q2,Data Scientist,Other or not stated,1019,898
+2024Q2,Data Scientist,Pune,139,123
+2024Q2,Data Scientist,Remote,329,291
+2024Q2,Machine Learning Engineer,Ahmedabad,1,1
+2024Q2,Machine Learning Engineer,Bengaluru,39,37
+2024Q2,Machine Learning Engineer,Chennai,10,9
+2024Q2,Machine Learning Engineer,Delhi NCR,20,20
+2024Q2,Machine Learning Engineer,Hyderabad,13,13
+2024Q2,Machine Learning Engineer,Mumbai,4,4
+2024Q2,Machine Learning Engineer,Other or not stated,43,39
+2024Q2,Machine Learning Engineer,Pune,20,20
+2024Q2,Machine Learning Engineer,Remote,29,28
+2024Q2,Software Engineer,Ahmedabad,4,3
+2024Q2,Software Engineer,Bengaluru,96,89
+2024Q2,Software Engineer,Chennai,18,14
+2024Q2,Software Engineer,Delhi NCR,30,28
+2024Q2,Software Engineer,Hyderabad,69,62
+2024Q2,Software Engineer,Kolkata,1,1
+2024Q2,Software Engineer,Mumbai,15,13
+2024Q2,Software Engineer,Other or not stated,114,102
+2024Q2,Software Engineer,Pune,28,27
+2024Q2,Software Engineer,Remote,72,65
+2024Q3,Business Analyst,Bengaluru,3,0
+2024Q3,Business Analyst,Delhi NCR,5,5
+2024Q3,Business Analyst,Hyderabad,35,29
+2024Q3,Business Analyst,Mumbai,1,1
+2024Q3,Business Analyst,Other or not stated,86,72
+2024Q3,Business Analyst,Pune,1,1
+2024Q3,Business Analyst,Remote,36,27
+2024Q3,Cloud Engineer,Bengaluru,7,7
+2024Q3,Cloud Engineer,Chennai,2,2
+2024Q3,Cloud Engineer,Delhi NCR,3,3
+2024Q3,Cloud Engineer,Hyderabad,6,5
+2024Q3,Cloud Engineer,Mumbai,1,0
+2024Q3,Cloud Engineer,Other or not stated,5,3
+2024Q3,Cloud Engineer,Pune,2,2
+2024Q3,Cloud Engineer,Remote,6,3
+2024Q3,Data Analyst,Bengaluru,20,19
+2024Q3,Data Analyst,Chennai,7,7
+2024Q3,Data Analyst,Delhi NCR,22,21
+2024Q3,Data Analyst,Hyderabad,117,97
+2024Q3,Data Analyst,Kolkata,1,1
+2024Q3,Data Analyst,Mumbai,11,9
+2024Q3,Data Analyst,Other or not stated,342,309
+2024Q3,Data Analyst,Pune,8,8
+2024Q3,Data Analyst,Remote,134,122
+2024Q3,Data Engineer,Ahmedabad,8,8
+2024Q3,Data Engineer,Bengaluru,365,353
+2024Q3,Data Engineer,Chennai,86,80
+2024Q3,Data Engineer,Delhi NCR,133,128
+2024Q3,Data Engineer,Hyderabad,194,186
+2024Q3,Data Engineer,Kolkata,6,6
+2024Q3,Data Engineer,Mumbai,106,106
+2024Q3,Data Engineer,Other or not stated,659,632
+2024Q3,Data Engineer,Pune,153,147
+2024Q3,Data Engineer,Remote,196,188
+2024Q3,Data Scientist,Ahmedabad,10,8
+2024Q3,Data Scientist,Bengaluru,176,167
+2024Q3,Data Scientist,Chennai,35,31
+2024Q3,Data Scientist,Delhi NCR,83,78
+2024Q3,Data Scientist,Hyderabad,107,88
+2024Q3,Data Scientist,Kolkata,2,2
+2024Q3,Data Scientist,Mumbai,72,65
+2024Q3,Data Scientist,Other or not stated,415,371
+2024Q3,Data Scientist,Pune,46,41
+2024Q3,Data Scientist,Remote,117,110
+2024Q3,Machine Learning Engineer,Ahmedabad,1,1
+2024Q3,Machine Learning Engineer,Bengaluru,14,12
+2024Q3,Machine Learning Engineer,Chennai,3,3
+2024Q3,Machine Learning Engineer,Delhi NCR,4,4
+2024Q3,Machine Learning Engineer,Hyderabad,2,2
+2024Q3,Machine Learning Engineer,Mumbai,5,4
+2024Q3,Machine Learning Engineer,Other or not stated,20,18
+2024Q3,Machine Learning Engineer,Pune,3,3
+2024Q3,Machine Learning Engineer,Remote,17,16
+2024Q3,Software Engineer,Bengaluru,44,41
+2024Q3,Software Engineer,Chennai,3,2
+2024Q3,Software Engineer,Delhi NCR,14,12
+2024Q3,Software Engineer,Hyderabad,26,25
+2024Q3,Software Engineer,Mumbai,1,1
+2024Q3,Software Engineer,Other or not stated,35,32
+2024Q3,Software Engineer,Pune,5,4
+2024Q3,Software Engineer,Remote,20,17
+2024Q4,Business Analyst,Bengaluru,4,2
+2024Q4,Business Analyst,Chennai,3,1
+2024Q4,Business Analyst,Delhi NCR,4,4
+2024Q4,Business Analyst,Hyderabad,79,63
+2024Q4,Business Analyst,Mumbai,5,4
+2024Q4,Business Analyst,Other or not stated,125,85
+2024Q4,Business Analyst,Pune,4,1
+2024Q4,Business Analyst,Remote,32,30
+2024Q4,Cloud Engineer,Ahmedabad,1,0
+2024Q4,Cloud Engineer,Bengaluru,16,13
+2024Q4,Cloud Engineer,Chennai,5,3
+2024Q4,Cloud Engineer,Delhi NCR,15,12
+2024Q4,Cloud Engineer,Hyderabad,17,13
+2024Q4,Cloud Engineer,Kolkata,2,2
+2024Q4,Cloud Engineer,Mumbai,6,4
+2024Q4,Cloud Engineer,Other or not stated,35,21
+2024Q4,Cloud Engineer,Pune,8,7
+2024Q4,Cloud Engineer,Remote,11,10
+2024Q4,Data Analyst,Bengaluru,25,22
+2024Q4,Data Analyst,Chennai,5,4
+2024Q4,Data Analyst,Delhi NCR,18,16
+2024Q4,Data Analyst,Hyderabad,204,163
+2024Q4,Data Analyst,Mumbai,10,9
+2024Q4,Data Analyst,Other or not stated,401,331
+2024Q4,Data Analyst,Pune,8,8
+2024Q4,Data Analyst,Remote,109,86
+2024Q4,Data Engineer,Ahmedabad,20,20
+2024Q4,Data Engineer,Bengaluru,304,288
+2024Q4,Data Engineer,Chennai,108,99
+2024Q4,Data Engineer,Delhi NCR,280,261
+2024Q4,Data Engineer,Hyderabad,232,219
+2024Q4,Data Engineer,Kolkata,18,17
+2024Q4,Data Engineer,Mumbai,102,96
+2024Q4,Data Engineer,Other or not stated,932,859
+2024Q4,Data Engineer,Pune,177,157
+2024Q4,Data Engineer,Remote,190,184
+2024Q4,Data Scientist,Ahmedabad,4,3
+2024Q4,Data Scientist,Bengaluru,72,64
+2024Q4,Data Scientist,Chennai,17,15
+2024Q4,Data Scientist,Delhi NCR,53,47
+2024Q4,Data Scientist,Hyderabad,141,119
+2024Q4,Data Scientist,Kolkata,4,3
+2024Q4,Data Scientist,Mumbai,28,22
+2024Q4,Data Scientist,Other or not stated,413,350
+2024Q4,Data Scientist,Pune,35,30
+2024Q4,Data Scientist,Remote,114,100
+2024Q4,Machine Learning Engineer,Ahmedabad,5,4
+2024Q4,Machine Learning Engineer,Bengaluru,17,16
+2024Q4,Machine Learning Engineer,Chennai,3,1
+2024Q4,Machine Learning Engineer,Delhi NCR,10,9
+2024Q4,Machine Learning Engineer,Hyderabad,12,11
+2024Q4,Machine Learning Engineer,Kolkata,1,1
+2024Q4,Machine Learning Engineer,Mumbai,3,3
+2024Q4,Machine Learning Engineer,Other or not stated,45,38
+2024Q4,Machine Learning Engineer,Pune,5,5
+2024Q4,Machine Learning Engineer,Remote,12,11
+2024Q4,Software Engineer,Ahmedabad,1,1
+2024Q4,Software Engineer,Bengaluru,58,47
+2024Q4,Software Engineer,Chennai,18,15
+2024Q4,Software Engineer,Delhi NCR,29,27
+2024Q4,Software Engineer,Hyderabad,73,67
+2024Q4,Software Engineer,Kolkata,1,0
+2024Q4,Software Engineer,Mumbai,15,12
+2024Q4,Software Engineer,Other or not stated,110,86
+2024Q4,Software Engineer,Pune,27,24
+2024Q4,Software Engineer,Remote,25,23
+2025Q1,Business Analyst,Bengaluru,6,6
+2025Q1,Business Analyst,Chennai,2,1
+2025Q1,Business Analyst,Delhi NCR,6,6
+2025Q1,Business Analyst,Hyderabad,132,91
+2025Q1,Business Analyst,Kolkata,1,0
+2025Q1,Business Analyst,Mumbai,4,2
+2025Q1,Business Analyst,Other or not stated,181,118
+2025Q1,Business Analyst,Pune,1,0
+2025Q1,Business Analyst,Remote,9,8
+2025Q1,Cloud Engineer,Ahmedabad,1,0
+2025Q1,Cloud Engineer,Bengaluru,34,28
+2025Q1,Cloud Engineer,Chennai,15,12
+2025Q1,Cloud Engineer,Delhi NCR,21,13
+2025Q1,Cloud Engineer,Hyderabad,27,22
+2025Q1,Cloud Engineer,Kolkata,2,2
+2025Q1,Cloud Engineer,Mumbai,6,5
+2025Q1,Cloud Engineer,Other or not stated,53,38
+2025Q1,Cloud Engineer,Pune,16,14
+2025Q1,Cloud Engineer,Remote,2,1
+2025Q1,Data Analyst,Ahmedabad,3,2
+2025Q1,Data Analyst,Bengaluru,20,15
+2025Q1,Data Analyst,Chennai,2,1
+2025Q1,Data Analyst,Delhi NCR,22,19
+2025Q1,Data Analyst,Hyderabad,429,292
+2025Q1,Data Analyst,Kolkata,2,2
+2025Q1,Data Analyst,Mumbai,7,6
+2025Q1,Data Analyst,Other or not stated,645,449
+2025Q1,Data Analyst,Pune,8,8
+2025Q1,Data Analyst,Remote,46,43
+2025Q1,Data Engineer,Ahmedabad,30,26
+2025Q1,Data Engineer,Bengaluru,473,423
+2025Q1,Data Engineer,Chennai,191,172
+2025Q1,Data Engineer,Delhi NCR,457,401
+2025Q1,Data Engineer,Hyderabad,399,357
+2025Q1,Data Engineer,Kolkata,30,28
+2025Q1,Data Engineer,Mumbai,181,160
+2025Q1,Data Engineer,Other or not stated,1362,1213
+2025Q1,Data Engineer,Pune,295,254
+2025Q1,Data Engineer,Remote,92,92
+2025Q1,Data Scientist,Ahmedabad,6,6
+2025Q1,Data Scientist,Bengaluru,67,59
+2025Q1,Data Scientist,Chennai,28,17
+2025Q1,Data Scientist,Delhi NCR,60,50
+2025Q1,Data Scientist,Hyderabad,191,147
+2025Q1,Data Scientist,Kolkata,5,2
+2025Q1,Data Scientist,Mumbai,15,13
+2025Q1,Data Scientist,Other or not stated,447,347
+2025Q1,Data Scientist,Pune,38,32
+2025Q1,Data Scientist,Remote,46,44
+2025Q1,Machine Learning Engineer,Ahmedabad,3,3
+2025Q1,Machine Learning Engineer,Bengaluru,26,19
+2025Q1,Machine Learning Engineer,Chennai,11,4
+2025Q1,Machine Learning Engineer,Delhi NCR,23,20
+2025Q1,Machine Learning Engineer,Hyderabad,24,18
+2025Q1,Machine Learning Engineer,Kolkata,3,3
+2025Q1,Machine Learning Engineer,Mumbai,8,6
+2025Q1,Machine Learning Engineer,Other or not stated,100,82
+2025Q1,Machine Learning Engineer,Pune,13,12
+2025Q1,Machine Learning Engineer,Remote,11,11
+2025Q1,Software Engineer,Ahmedabad,4,4
+2025Q1,Software Engineer,Bengaluru,50,45
+2025Q1,Software Engineer,Chennai,19,16
+2025Q1,Software Engineer,Delhi NCR,32,28
+2025Q1,Software Engineer,Hyderabad,78,67
+2025Q1,Software Engineer,Kolkata,1,1
+2025Q1,Software Engineer,Mumbai,14,14
+2025Q1,Software Engineer,Other or not stated,131,103
+2025Q1,Software Engineer,Pune,30,24
+2025Q1,Software Engineer,Remote,7,6
+2025Q2,Business Analyst,Bengaluru,15,14
+2025Q2,Business Analyst,Chennai,2,1
+2025Q2,Business Analyst,Delhi NCR,13,11
+2025Q2,Business Analyst,Hyderabad,98,73
+2025Q2,Business Analyst,Mumbai,3,2
+2025Q2,Business Analyst,Other or not stated,181,113
+2025Q2,Business Analyst,Pune,8,6
+2025Q2,Business Analyst,Remote,12,11
+2025Q2,Cloud Engineer,Ahmedabad,1,1
+2025Q2,Cloud Engineer,Bengaluru,25,24
+2025Q2,Cloud Engineer,Chennai,10,8
+2025Q2,Cloud Engineer,Delhi NCR,20,19
+2025Q2,Cloud Engineer,Hyderabad,21,20
+2025Q2,Cloud Engineer,Mumbai,5,5
+2025Q2,Cloud Engineer,Other or not stated,71,52
+2025Q2,Cloud Engineer,Pune,18,16
+2025Q2,Cloud Engineer,Remote,9,9
+2025Q2,Data Analyst,Bengaluru,23,20
+2025Q2,Data Analyst,Chennai,9,8
+2025Q2,Data Analyst,Delhi NCR,17,14
+2025Q2,Data Analyst,Hyderabad,529,379
+2025Q2,Data Analyst,Kolkata,2,2
+2025Q2,Data Analyst,Mumbai,2,2
+2025Q2,Data Analyst,Other or not stated,1130,818
+2025Q2,Data Analyst,Pune,12,11
+2025Q2,Data Analyst,Remote,48,38
+2025Q2,Data Engineer,Ahmedabad,27,24
+2025Q2,Data Engineer,Bengaluru,389,357
+2025Q2,Data Engineer,Chennai,151,144
+2025Q2,Data Engineer,Delhi NCR,399,368
+2025Q2,Data Engineer,Hyderabad,317,292
+2025Q2,Data Engineer,Kolkata,24,22
+2025Q2,Data Engineer,Mumbai,172,159
+2025Q2,Data Engineer,Other or not stated,2667,2510
+2025Q2,Data Engineer,Pune,249,232
+2025Q2,Data Engineer,Remote,80,78
+2025Q2,Data Scientist,Ahmedabad,1,1
+2025Q2,Data Scientist,Bengaluru,41,38
+2025Q2,Data Scientist,Chennai,29,25
+2025Q2,Data Scientist,Delhi NCR,36,33
+2025Q2,Data Scientist,Hyderabad,109,82
+2025Q2,Data Scientist,Kolkata,5,5
+2025Q2,Data Scientist,Mumbai,13,12
+2025Q2,Data Scientist,Other or not stated,631,505
+2025Q2,Data Scientist,Pune,36,31
+2025Q2,Data Scientist,Remote,49,44
+2025Q2,Machine Learning Engineer,Ahmedabad,3,3
+2025Q2,Machine Learning Engineer,Bengaluru,42,37
+2025Q2,Machine Learning Engineer,Chennai,12,9
+2025Q2,Machine Learning Engineer,Delhi NCR,39,37
+2025Q2,Machine Learning Engineer,Hyderabad,14,9
+2025Q2,Machine Learning Engineer,Kolkata,1,0
+2025Q2,Machine Learning Engineer,Mumbai,4,4
+2025Q2,Machine Learning Engineer,Other or not stated,227,180
+2025Q2,Machine Learning Engineer,Pune,25,22
+2025Q2,Machine Learning Engineer,Remote,18,17
+2025Q2,Software Engineer,Ahmedabad,3,3
+2025Q2,Software Engineer,Bengaluru,69,61
+2025Q2,Software Engineer,Chennai,19,17
+2025Q2,Software Engineer,Delhi NCR,47,38
+2025Q2,Software Engineer,Hyderabad,46,38
+2025Q2,Software Engineer,Kolkata,6,6
+2025Q2,Software Engineer,Mumbai,15,10
+2025Q2,Software Engineer,Other or not stated,145,126
+2025Q2,Software Engineer,Pune,53,45
+2025Q2,Software Engineer,Remote,22,17

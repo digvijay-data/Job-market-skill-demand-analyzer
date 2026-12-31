@@ -2,9 +2,9 @@
 
 **What do Indian tech employers actually ask for, which skills are rising or falling, and which ones pay more?**
 
-An end-to-end data analysis and ML project: it turns free-text job postings into structured skill data, tracks two years of demand trends, estimates the salary premium of each skill with a hedonic wage regression, predicts salaries, and gives a personalised "what should I learn next?" recommendation in an interactive Streamlit dashboard.
+Answers come from **94,291 real Indian job postings** by 20,911 companies, January 2023 to June 2025. The dashboard shows what employers ask for by role and city, what has really changed since 2023, and which skill to learn next for the job you want. A second, simulated market with known answers is used to test the salary and text-extraction methods.
 
-![Python](https://img.shields.io/badge/Python-3.12%2B-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-red) ![Tests](https://img.shields.io/badge/tests-20%20passing-brightgreen) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-red) ![Tests](https://img.shields.io/badge/tests-29%20passing-brightgreen) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://job-market-skill-demand-analyzer.streamlit.app) **Live demo:** https://job-market-skill-demand-analyzer.streamlit.app *(deploy steps below)*
 
@@ -33,11 +33,43 @@ The raw signal exists (thousands of job postings every month), but it is unstruc
 
 ---
 
-## Key findings
+## What 94,291 real postings say
+
+![What changed since 2023](reports/screenshots/real_trends.png)
+
+| # | Finding | Numbers |
+|---|---------|---------|
+| 1 | **SQL and Python are still the base of every data job.** | 62% and 61% of postings, July 2024 to June 2025 |
+| 2 | **Cloud data platforms are the clearest winners.** | Since early 2023: Azure 26% → 33%, Databricks 12% → 18%, GCP 10% → 16%, Snowflake 11% → 16% |
+| 3 | **R and Hadoop are fading.** | R 16% → 10%, Hadoop 17% → 12%, Java 17% → 12% |
+| 4 | **For analysts, Power BI is catching up with Tableau.** | Power BI 12% → 15% while Tableau went 18% → 15%, all roles |
+| 5 | **GenAI jobs went from nothing to a real but small niche.** | GenAI, LLM or agentic in the job title: 0.02% in Q1 2023, 1.2% in Q2 2025 |
+| 6 | **Most Indian postings hide pay.** | 953 of 94,291 show a yearly salary, too few to price single skills |
+
+Shares are of the 83,990 postings that list skills. Every change listed above is clear of zero in a 95% interval that resamples whole companies.
+
+| In demand now, by role and city | What should I learn next? |
+|---|---|
+| ![Demand](reports/screenshots/real_demand.png) | ![Advisor](reports/screenshots/real_advisor.png) |
+
+**Two traps this avoids**
+
+- **Reposts.** 16% of the 112,904 collected rows are the same company, title and place posted again in the same month. One is kept.
+- **A changing mix.** Data Scientist jobs fell from 26% to 10% of what was collected, which on its own makes every ML skill look as if it were dying. Each role is compared with itself, then averaged with fixed weights. A test proves that a pure change of mix gives a trend of zero.
+
+**What to keep in mind.** The postings cover data, analytics, cloud and some software jobs found through Google, not the whole market. The source tags about 4% fewer skills per posting in 2025 than in 2023, so small falls (Python, SQL) may be partly that. It has no tags for LLMs, RAG or LangChain, which is why finding 5 uses job titles.
+
+**Source:** job postings collected by [Luke Barousse](https://www.lukebarousse.com/sql-de) for his public SQL course. The raw 390 MB is not copied here, only counts in [`data/real/`](data/real). Rebuild them with `python -m skill_demand.real_data --download ~/job_postings` (about 10 seconds after the download).
+
+---
+
+## The simulated market: testing the methods
+
+Real postings rarely show pay, so the salary regression, the salary model and the text extraction are tested on 12,000 generated postings where the right answers are known. **The numbers in this section describe the simulation, not India.**
 
 12,000 postings · 10 role families · 9 locations · Jan 2024 to Dec 2025
 
-| # | Finding | Evidence |
+| # | Result on simulated data | Evidence |
 |---|---------|----------|
 | 1 | **SQL (60%) and Python (57%) are table stakes** across every data role. | `skill_demand.csv` |
 | 2 | **GenAI is the fastest-moving segment.** "Generative AI" went from 3.8% to 19.6% of all tech postings, LLMs from 3.5% to 14.3%. RAG, LangChain and vector databases went from under 1% to about 6% each. | `skill_trends.csv` |
@@ -108,7 +140,7 @@ The linear model wins narrowly because log-salary is close to additive in these 
 
 ## Dashboard screenshots
 
-All screenshots below are of the real Streamlit app running locally (`streamlit run app/streamlit_app.py`).
+These show the simulated market page. All are of the real Streamlit app running locally (`streamlit run app/streamlit_app.py`).
 
 **1. Skill demand:** KPIs, top skills, skill categories and the skill pairs employers ask for together.
 ![Skill demand tab](reports/screenshots/dashboard_demand.png)
@@ -151,7 +183,7 @@ pytest                                   # run the test suite
 ### Run the tests
 
 ```bash
-pytest -q          # 20 tests: skill extraction, title rules, data checks, analysis, model, recommender, dashboard
+pytest -q          # 29 tests: skill extraction, title rules, data checks, analysis, model, recommender, dashboard
 ```
 
 The tests check, for example, that "R&D" is not read as the R language, that the regression recovers the known salary premiums, that the salary model beats the baseline, and that every dashboard tab renders without errors. GitHub Actions runs the pipeline and the tests on every push.
@@ -193,15 +225,18 @@ Job boards such as Naukri, LinkedIn and Indeed do not allow their postings to be
 
 Because the true effects are known, the project can **validate its own methods**: the hedonic regression recovers the simulated skill premiums with a correlation of 0.96, and the extractor's precision and recall are measured against ground truth (see `tests/`). The *methods* are the deliverable; the specific numbers describe the simulation, not the live market.
 
+**How did my assumptions compare with the real data?** I built the simulation before I had the real postings. It was close on the basics (SQL 60% simulated against 62% real, Python 57% against 61%) and right about the direction for Databricks, Snowflake and Hadoop. It was far too excited about GenAI and guessed that TensorFlow was falling, which the real postings do not show.
+
 ---
 
 ## Project structure
 
 ```
 job-market-skill-demand-analyzer/
-├── app/streamlit_app.py           # interactive dashboard
+├── app/streamlit_app.py           # interactive dashboard (real page in real_market.py)
 ├── data/
 │   ├── raw/job_postings.csv       # 12,000 postings (synthetic, reproducible)
+│   ├── real/                      # counts from 94,291 real postings
 │   ├── sample/                    # 200-row sample for a quick look
 │   └── processed/                 # analysis tables + metrics.json (model and clean data are rebuilt)
 ├── notebooks/01_skill_demand_analysis.ipynb   # full EDA and modelling walkthrough
@@ -209,6 +244,7 @@ job-market-skill-demand-analyzer/
 │   ├── figures/                   # static charts used above
 │   └── screenshots/               # dashboard screenshots + demo.gif
 ├── src/skill_demand/
+│   ├── real_data.py               # real postings: cleaning, role-adjusted trends, advice
 │   ├── skills.py                  # taxonomy + skill extraction
 │   ├── preprocess.py              # title normalisation, cleaning, skill matrix
 │   ├── analysis.py                # demand, trends, co-occurrence, hedonic premiums
@@ -217,7 +253,7 @@ job-market-skill-demand-analyzer/
 │   ├── viz.py                     # matplotlib figures
 │   ├── generate_data.py           # documented synthetic data generator
 │   └── pipeline.py                # end-to-end runner
-├── tests/                         # 20 pytest tests (extraction, data, analysis, model, app)
+├── tests/                         # 29 pytest tests (extraction, data, analysis, model, app)
 ├── Makefile · pyproject.toml · requirements.txt
 └── .github/workflows/ci.yml       # runs the pipeline and tests on every push
 ```
@@ -228,7 +264,7 @@ Python · pandas · NumPy · scikit-learn · regex-based NLP · matplotlib · Pl
 
 ## Possible extensions
 
-* Plug in a live scraper or an official dataset and schedule monthly refreshes.
+* Refresh the real counts when the source publishes later months.
 * Replace regex extraction with an LLM or a fine-tuned NER model for unseen skills, keeping the regex as a fast baseline.
 * Add city-level and company-level demand forecasting (Prophet or SARIMA on monthly shares).
 

@@ -10,12 +10,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "app"))
 
 import joblib  # noqa: E402
 import pandas as pd  # noqa: E402
 import plotly.express as px  # noqa: E402
 import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
+from real_market import render as render_real_market  # noqa: E402
 
 from skill_demand import analysis  # noqa: E402
 from skill_demand.preprocess import skill_matrix  # noqa: E402
@@ -27,6 +29,13 @@ SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a
 BLUE, RED, GREY = "#257de0", "#ec4647", "#bdbdbd"
 
 st.set_page_config(page_title="Job Market Skill Demand Analyzer", layout="wide")
+
+page = st.sidebar.radio("Data", ["Real postings", "Simulated market"],
+                        help="Real: counts from 94,000 Indian postings. Simulated: a market with known answers, "
+                             "used to test the salary and skill-extraction methods.")
+if page == "Real postings":
+    render_real_market()
+    st.stop()
 
 
 @st.cache_resource(show_spinner="Building dataset and models (first run only)...")
@@ -81,8 +90,8 @@ st.sidebar.markdown("---")
 st.sidebar.caption("Data: calibrated synthetic postings (Jan 2024 - Dec 2025). See README for methodology.")
 
 # ---------------- header + KPIs ----------------
-st.title("Job Market Skill Demand Analyzer")
-st.caption("What Indian tech employers ask for, which skills are rising, and which ones pay more.")
+st.title("Simulated market: testing the methods")
+st.caption("12,000 generated postings with known skill effects. Use the real postings page for market facts.")
 
 if d.empty:
     st.warning("No postings match these filters.")
